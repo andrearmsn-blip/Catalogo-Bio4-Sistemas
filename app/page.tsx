@@ -18,7 +18,7 @@ export default async function Home({
     <main className="min-h-screen">
       {CONFIG.aviso && (
         <div
-          className="no-print px-5 py-5 text-center text-2xl font-extrabold uppercase tracking-[0.2em] text-white sm:py-6 sm:text-4xl"
+          className="no-print px-5 px-5 py-3 text-center text-lg font-extrabold uppercase tracking-[0.12em] text-white sm:py-4 sm:text-2xl"
           style={{ background: "linear-gradient(90deg, #c8102e, #9d0b22)" }}
         >
           {CONFIG.aviso}
